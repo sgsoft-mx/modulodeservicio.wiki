@@ -11,6 +11,7 @@ En la siguiente lista se mostrarán las diferentes dependencias con las que cuen
 * Módulo de órdenes de reparación
 * Módulo de Almacén 
 * Módulo de Facturación
+
 ***
 ### Archivos del Módulo
 * Init.py: Este archivo importa el nombre del archivo principal; nombre.py.
@@ -24,7 +25,7 @@ En la siguiente lista se mostrarán las diferentes dependencias con las que cuen
                  * Creación de factura electrónica.
                  * Cambio de productos.
                  *Cálculo de cuentas referentes al módulo de Contabilidad. 
-* NOmre_view.xml: En este archivo contiene las vistas del módulo, dichas vistas son:
+* Nobmre_view.xml: En este archivo contiene las vistas del módulo, dichas vistas son:
                 * Vista Formulario
                 * Vista de árbol (En Lista)
                 

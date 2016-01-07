@@ -1,6 +1,6 @@
 ## ÓRDENES DE SERVICIO
 
-### MÓDULOS NECESARIOS (Dependencias)
+### Módulos Necesarios (Dependencias)
 
 ***
 En la siguiente lista se mostrarán las diferentes dependencias con las que cuenta el  módulo Órdenes de Servicio.

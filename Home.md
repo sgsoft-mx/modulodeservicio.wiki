@@ -18,13 +18,21 @@ En la siguiente lista se mostrarán las diferentes dependencias con las que cuen
 * openerp.py: Este archivo contiene la descripción y las especificaciones del módulo que se mostrarán a la hora de  .
   ser instalado.
 * Nombre_modulo.py: Este archivo contiene en control de cada una de las funciones con las que se ha desarrollado el módulo para que este funcione de acuerdo con las especificaciones que el usuario requiera. En él, se agregan cada una de las dependencias que tendrá el módulo, así como las funciones, las cuáles son:
+
                  * Cálculo de impuestos, dependientes de los módulos de Contabilidad, Ventas, Compras y Almacén.
+
                  * Cambio de productos y movimientos, dependientes de el módulo de Almacén.
+
                  * Confirmación de la orden de servicio del mismo módulo.
+
                  * Cancelación de la orden de servicio del mismo módulo.
+
                  * Creación de factura electrónica.
+
                  * Cambio de productos.
+
                  *Cálculo de cuentas referentes al módulo de Contabilidad. 
+
 * Nobmre_view.xml: En este archivo contiene las vistas del módulo, dichas vistas son:
                 * Vista Formulario
                 * Vista de árbol (En Lista)

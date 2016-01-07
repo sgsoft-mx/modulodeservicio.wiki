@@ -33,7 +33,9 @@ En la siguiente lista se mostrarán las diferentes dependencias con las que cuen
                  *Cálculo de cuentas referentes al módulo de Contabilidad. 
 
 * Nobmre_view.xml: En este archivo contiene las vistas del módulo, dichas vistas son:
+
                 * Vista Formulario
+
                 * Vista de árbol (En Lista)
                 
 ### Nota:No se pueden Cambiar los documentos con terminación nombre.py y nombre_view.xml en conjunto con los nombres a los objetos.

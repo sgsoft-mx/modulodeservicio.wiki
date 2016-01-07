@@ -1,7 +1,7 @@
-## ÓRDENES DE SERVICIO
+                                             ## ÓRDENES DE SERVICIO
 
 ***
-### MÓDULOS NECESARIOS (Dependencias)
+   ### MÓDULOS NECESARIOS (Dependencias)
 
 ***
 En la siguiente lista se mostrarán las diferentes dependencias con las que cuenta el  módulo Órdenes de Servicio.
@@ -13,7 +13,7 @@ En la siguiente lista se mostrarán las diferentes dependencias con las que cuen
 * Módulo de Facturación
 
 ***
-### Archivos del Módulo
+   ### Archivos del Módulo
 * Init.py: Este archivo importa el nombre del archivo principal; nombre.py.
 * openerp.py: Este archivo contiene la descripción y las especificaciones del módulo que se mostrarán a la hora de  .
   ser instalado.
